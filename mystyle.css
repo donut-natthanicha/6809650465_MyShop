@@ -24,11 +24,11 @@ body  {
     z-index: 10;
 }
 
-.hea
 .nav   {
      display: flex;
      gap: 20px;
-     list-style: none;
+     list-style: center;
+      justify-content: space-between; 
 }
 
 .navbar {
@@ -74,7 +74,7 @@ body  {
 }
 
 .Blossom h1 {
-    font-size: 1.2em;
+    font-size: 3.0em;
     color: #fff8f8;
 }
 
@@ -170,11 +170,3 @@ footer  {
     }
 
    
-
-
-
-
-
-
-
-
